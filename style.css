@@ -1,0 +1,33 @@
+.content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    width: 50px;
+    border: 5px solid rgba(90, 182, 235, 0.993);
+    border-radius: 15px;
+    background-color: rgb(49, 50, 95);
+    margin: 2px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.demo{
+    display: flex;
+}
+
+.content.selected {
+    background-color: aqua; /* selección permanente */
+}
+
+.content.hidden {
+    background-color: rgb(49, 50, 95); /* bloque oculto */
+}
+
+.content.show-temporary {
+    background-color: orange; /* bloque mostrado temporalmente */
+}
+.content.hidden {
+    background-color: rgb(49, 50, 95);
+    cursor: pointer; /* para que se pueda clicar */
+}
